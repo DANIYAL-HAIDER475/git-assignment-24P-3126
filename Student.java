@@ -18,21 +18,18 @@ public class Student {
 
         return sum / marks.length;
     }
-}
-public String grade() {
-    double avg = average();
 
-<<<<<<< HEAD
-    if (avg >= 90) {
-=======
-    if (avg >= 85) {
->>>>>>> feature-grading
-        return "A";
-    } else if (avg >= 80) {
-        return "B";
-    } else if (avg >= 70) {
-        return "C";
-    } else {
-        return "F";
+    public String grade() {
+        double avg = average();
+
+        if (avg >= 90) {
+            return "A";
+        } else if (avg >= 80) {
+            return "B";
+        } else if (avg >= 70) {
+            return "C";
+        } else {
+            return "F";
+        }
     }
 }
